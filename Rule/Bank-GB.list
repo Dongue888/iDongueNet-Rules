@@ -1,12 +1,17 @@
+DOMAIN,asset-metadata-service-production.s3.amazonaws.com
+DOMAIN,d1dwhf283nul1c.cloudfront.net
 DOMAIN,kraken.zendesk.com
 DOMAIN,monzo.statuspage.io
 DOMAIN,payzilch.eu.auth0.com
+DOMAIN,pod-18-sunco-ws.zendesk.com
+DOMAIN,transfergo.zendesk.com
 DOMAIN,zilch-api.arkoselabs.com
 DOMAIN,zilch.onelink.me
 DOMAIN,zopa.me
 DOMAIN,zopa.onelink.me
 DOMAIN-SUFFIX,bbc.co.uk
 DOMAIN-SUFFIX,chase.co.uk
+DOMAIN-SUFFIX,classix-unlimited.co.uk
 DOMAIN-SUFFIX,clublloyds.com
 DOMAIN-SUFFIX,coinbase.com
 DOMAIN-SUFFIX,hsbc.co.uk

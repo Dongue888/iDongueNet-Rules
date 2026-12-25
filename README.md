@@ -1,25 +1,36 @@
 # iDongueNet Rules
 
-公共域名匹配清单，采用 Surge 规则集文本格式。每行只写匹配条件，具体出口由使用方决定。Mihomo 可按 classical、text 类型加载。
+公共规则清单，采用 Surge / Mihomo (`classical` + `text`) 通用文本格式。每行只写匹配条件，具体出口策略由客户端配置决定。
 
-| 分类 | 内容 |
-| --- | --- |
-| [英国服务](Rule/Bank-GB.list) | 英国相关金融、支付与其他服务 |
-| [德国服务](Rule/Bank-DE.list) | 德国相关金融与支付服务 |
-| [拦截](Rule/Reject.list) | 广告域名与关键字，使用前请检查误拦截风险 |
-| [直连](Rule/Direct.list) | Apple 等常用服务 |
-| [AI](Rule/AI.list) | ChatGPT、Claude、Gemini、Grok 等模型和开发工具 |
-| [日常](Rule/Daily.list) | 搜索、视频、社交和开发服务 |
-| 默认 | 在客户端用 FINAL 或 MATCH 设置 |
+| 建议顺序 | 规则清单 | 用途说明 | 推荐策略 |
+| --- | --- | --- | --- |
+| 1 | [Reject.list](Rule/Reject.list) | 广告与隐私追踪拦截 | `REJECT` |
+| 2 | [Apple.list](Rule/Apple.list) | Apple 系统、iCloud、App Store 及 APNs 推送（含 `17.0.0.0/8`） | `Daily` |
+| 3 | [Bank-GB.list](Rule/Bank-GB.list) | 英国银行、支付及金融服务（Lloyds / Monzo / Zopa / TransferGo / Coinbase / LemFi / Yonder / PayPal 等） | `Bank-GB` |
+| 4 | [Bank-DE.list](Rule/Bank-DE.list) | 德国银行及金融服务（Bunq / N26 / VIMpay / Satispay / XTB 等） | `Bank-DE` |
+| 5 | [AI.list](Rule/AI.list) | ChatGPT / Claude / Gemini / Muse AI / Antigravity / Grok 等 AI 服务 | `AI` |
+| 6 | [Daily.list](Rule/Daily.list) | 搜索、视频、社交、开发及 Telegram（含官方 IP 段） | `Daily` |
+| 7 | [Direct.list](Rule/Direct.list) | 国内高频站点及 Wise / Outlook / Steam 等明确直连服务 | `DIRECT` |
 
-## 接入
+> 建议在客户端规则顶部保留局域网直连（`RULE-SET,LAN,DIRECT`）与 `DOMAIN,captive.apple.com,DIRECT`（防止公共 Wi-Fi 认证页受阻），并在 `Daily.list` 后按需补充 `DOMAIN-SUFFIX,co.uk,Bank-GB`、`GEOIP,CN,DIRECT` 与 `FINAL,Daily`。
 
-以英国服务清单为例，将 Bank-GB 换成自己的策略名。
+## 接入示例
+
+### Surge
 
 ```ini
-RULE-SET,https://raw.githubusercontent.com/Dongue888/iDongueNet-Rules/main/Rule/Bank-GB.list,Bank-GB
+RULE-SET,https://raw.githubusercontent.com/Dongue888/iDongueNet-Rules/main/Rule/Apple.list,Daily
 ```
 
-AI 规则应放在日常规则前，以免 Google 等通用域名先匹配。英国的 co.uk 兜底应放在具体的 Google、YouTube 和 Apple 规则之后。
+### Clash / Mihomo
 
-这些列表只覆盖公共域名，不能保证某个应用的所有请求都命中。更精确的内容商店例外应排在 Apple 域名之前。UDP 限制、局域网、地区路由和兜底由客户端配置。需要固定版本时可将 main 替换为审核过的提交号。
+```yaml
+rule-providers:
+  apple:
+    type: http
+    behavior: classical
+    format: text
+    url: "https://raw.githubusercontent.com/Dongue888/iDongueNet-Rules/main/Rule/Apple.list"
+    path: ./ruleset/apple.list
+    interval: 86400
+```

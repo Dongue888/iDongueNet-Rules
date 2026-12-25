@@ -1,6 +1,23 @@
 DOMAIN,connect.facebook.net
 DOMAIN,open-vsx.org
 DOMAIN,voice.telephony.goog
+DOMAIN-KEYWORD,amazon
+DOMAIN-KEYWORD,blogspot
+DOMAIN-KEYWORD,discord
+DOMAIN-KEYWORD,dropbox
+DOMAIN-KEYWORD,facebook
+DOMAIN-KEYWORD,github
+DOMAIN-KEYWORD,gmail
+DOMAIN-KEYWORD,google
+DOMAIN-KEYWORD,instagram
+DOMAIN-KEYWORD,netflix
+DOMAIN-KEYWORD,pinterest
+DOMAIN-KEYWORD,spotify
+DOMAIN-KEYWORD,telegram
+DOMAIN-KEYWORD,twitter
+DOMAIN-KEYWORD,whatsapp
+DOMAIN-KEYWORD,wikipedia
+DOMAIN-KEYWORD,youtube
 DOMAIN-SUFFIX,0emm.com
 DOMAIN-SUFFIX,1e100.net
 DOMAIN-SUFFIX,1ucrs.com
@@ -17,7 +34,6 @@ DOMAIN-SUFFIX,adsensecustomsearchads.com
 DOMAIN-SUFFIX,adsenseformobileapps.com
 DOMAIN-SUFFIX,advertisercommunity.com
 DOMAIN-SUFFIX,advertiserscommunity.com
-DOMAIN-SUFFIX,ai.com
 DOMAIN-SUFFIX,amp.dev
 DOMAIN-SUFFIX,ampproject.com
 DOMAIN-SUFFIX,ampproject.net
@@ -38,6 +54,7 @@ DOMAIN-SUFFIX,appbridge.it
 DOMAIN-SUFFIX,apps5.oingo.com
 DOMAIN-SUFFIX,appspot.com
 DOMAIN-SUFFIX,apture.com
+DOMAIN-SUFFIX,archive.org
 DOMAIN-SUFFIX,area120.com
 DOMAIN-SUFFIX,asp-cc.com
 DOMAIN-SUFFIX,autodraw.com
@@ -46,6 +63,7 @@ DOMAIN-SUFFIX,bandpage.com
 DOMAIN-SUFFIX,baselinestudy.com
 DOMAIN-SUFFIX,baselinestudy.org
 DOMAIN-SUFFIX,bazel.build
+DOMAIN-SUFFIX,bbc.com
 DOMAIN-SUFFIX,bdn.dev
 DOMAIN-SUFFIX,beatthatquote.com
 DOMAIN-SUFFIX,blink.org
@@ -204,6 +222,7 @@ DOMAIN-SUFFIX,fastlane.tools
 DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,fb.me
 DOMAIN-SUFFIX,fbcdn.net
+DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,feedburner.com
 DOMAIN-SUFFIX,fflick.com
 DOMAIN-SUFFIX,financeleadsonline.com
@@ -234,6 +253,7 @@ DOMAIN-SUFFIX,ggoogle.com
 DOMAIN-SUFFIX,ggpht.com
 DOMAIN-SUFFIX,gipscorp.com
 DOMAIN-SUFFIX,github.com
+DOMAIN-SUFFIX,githubusercontent.com
 DOMAIN-SUFFIX,gkecnapps.cn
 DOMAIN-SUFFIX,globaledu.org
 DOMAIN-SUFFIX,gmail.com
@@ -505,7 +525,6 @@ DOMAIN-SUFFIX,goolge.com
 DOMAIN-SUFFIX,gooogle.com
 DOMAIN-SUFFIX,graph.org
 DOMAIN-SUFFIX,gridaware.app
-DOMAIN-SUFFIX,groq.com
 DOMAIN-SUFFIX,gsrc.io
 DOMAIN-SUFFIX,gstatic-cn.com
 DOMAIN-SUFFIX,gstatic.cn
@@ -533,6 +552,7 @@ DOMAIN-SUFFIX,hwgo.com
 DOMAIN-SUFFIX,iam.soy
 DOMAIN-SUFFIX,iamremarkable.org
 DOMAIN-SUFFIX,igoogle.com
+DOMAIN-SUFFIX,imgur.com
 DOMAIN-SUFFIX,impermium.com
 DOMAIN-SUFFIX,instagram.com
 DOMAIN-SUFFIX,itasoftware.com
@@ -546,6 +566,7 @@ DOMAIN-SUFFIX,keytransparency.foo
 DOMAIN-SUFFIX,keytransparency.org
 DOMAIN-SUFFIX,lanternal.com
 DOMAIN-SUFFIX,legra.ph
+DOMAIN-SUFFIX,licdn.com
 DOMAIN-SUFFIX,like.com
 DOMAIN-SUFFIX,line-apps.com
 DOMAIN-SUFFIX,line-cdn.net
@@ -556,8 +577,9 @@ DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,madewithcode.com
 DOMAIN-SUFFIX,material.io
 DOMAIN-SUFFIX,mdialog.com
+DOMAIN-SUFFIX,medium.com
 DOMAIN-SUFFIX,meet.new
-DOMAIN-SUFFIX,meta.com
+DOMAIN-SUFFIX,mega.nz
 DOMAIN-SUFFIX,mfg-inspector.com
 DOMAIN-SUFFIX,mobileview.page
 DOMAIN-SUFFIX,moodstocks.com
@@ -567,6 +589,8 @@ DOMAIN-SUFFIX,netflix.com
 DOMAIN-SUFFIX,neverware.com
 DOMAIN-SUFFIX,nflxvideo.net
 DOMAIN-SUFFIX,nomulus.foo
+DOMAIN-SUFFIX,nyt.com
+DOMAIN-SUFFIX,nytimes.com
 DOMAIN-SUFFIX,oasisfeng.com
 DOMAIN-SUFFIX,oauthz.com
 DOMAIN-SUFFIX,ok.gle
@@ -594,6 +618,7 @@ DOMAIN-SUFFIX,picnik.com
 DOMAIN-SUFFIX,pinterest.com
 DOMAIN-SUFFIX,pittpatt.com
 DOMAIN-SUFFIX,pixate.com
+DOMAIN-SUFFIX,pixiv.net
 DOMAIN-SUFFIX,pki.goog
 DOMAIN-SUFFIX,plus.codes
 DOMAIN-SUFFIX,polymer-project.org
@@ -617,6 +642,7 @@ DOMAIN-SUFFIX,quiksee.com
 DOMAIN-SUFFIX,raw.githubusercontent.com
 DOMAIN-SUFFIX,recaptcha-cn.net
 DOMAIN-SUFFIX,recaptcha.net
+DOMAIN-SUFFIX,redd.it
 DOMAIN-SUFFIX,reddit.com
 DOMAIN-SUFFIX,redhotlabs.com
 DOMAIN-SUFFIX,registry.google
@@ -630,6 +656,7 @@ DOMAIN-SUFFIX,schema.org
 DOMAIN-SUFFIX,schemer.com
 DOMAIN-SUFFIX,screenwisetrends.com
 DOMAIN-SUFFIX,screenwisetrendspanel.com
+DOMAIN-SUFFIX,services.googleapis.cn
 DOMAIN-SUFFIX,shattered.io
 DOMAIN-SUFFIX,signal.org
 DOMAIN-SUFFIX,snapchat.com
@@ -674,6 +701,7 @@ DOMAIN-SUFFIX,thinkquarterly.co.uk
 DOMAIN-SUFFIX,thinkquarterly.com
 DOMAIN-SUFFIX,thinkwithgoogle.com
 DOMAIN-SUFFIX,threads.com
+DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiltbrush.com
 DOMAIN-SUFFIX,tumblr.com
 DOMAIN-SUFFIX,twimg.com
@@ -687,6 +715,7 @@ DOMAIN-SUFFIX,urchin.com
 DOMAIN-SUFFIX,useplannr.com
 DOMAIN-SUFFIX,usvimosquito.com
 DOMAIN-SUFFIX,usvimosquitoproject.com
+DOMAIN-SUFFIX,v2ex.com
 DOMAIN-SUFFIX,v8.dev
 DOMAIN-SUFFIX,v8project.org
 DOMAIN-SUFFIX,velostrata.com
@@ -711,6 +740,8 @@ DOMAIN-SUFFIX,whatbrowser.org
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,widevine.com
+DOMAIN-SUFFIX,wikimedia.org
+DOMAIN-SUFFIX,wikipedia.org
 DOMAIN-SUFFIX,withgoogle.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,womenwill.com
@@ -901,3 +932,16 @@ DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,zoom.us
 DOMAIN-SUFFIX,zukunftswerkstatt.de
 DOMAIN-SUFFIX,zynamics.com
+IP-CIDR,149.154.160.0/20,no-resolve
+IP-CIDR,185.76.151.0/24,no-resolve
+IP-CIDR,91.105.192.0/23,no-resolve
+IP-CIDR,91.108.12.0/22,no-resolve
+IP-CIDR,91.108.16.0/22,no-resolve
+IP-CIDR,91.108.4.0/22,no-resolve
+IP-CIDR,91.108.56.0/22,no-resolve
+IP-CIDR,91.108.8.0/21,no-resolve
+IP-CIDR6,2001:67c:4e8::/48,no-resolve
+IP-CIDR6,2001:b28:f23c::/48,no-resolve
+IP-CIDR6,2001:b28:f23d::/48,no-resolve
+IP-CIDR6,2001:b28:f23f::/48,no-resolve
+IP-CIDR6,2a0a:f280::/32,no-resolve
