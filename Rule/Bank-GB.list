@@ -22,6 +22,8 @@ DOMAIN-SUFFIX,lloydsbank.co.uk
 DOMAIN-SUFFIX,lloydsbank.com
 DOMAIN-SUFFIX,lloydsbanking.com
 DOMAIN-SUFFIX,lloydsbankinggroup.com
+DOMAIN-SUFFIX,mnc030.mcc234.pub.3gppnetwork.org
+DOMAIN-SUFFIX,mnc033.mcc234.pub.3gppnetwork.org
 DOMAIN-SUFFIX,monzo-alt.net
 DOMAIN-SUFFIX,monzo.com
 DOMAIN-SUFFIX,paypal.com
@@ -39,3 +41,4 @@ DOMAIN-SUFFIX,yondercard.com
 DOMAIN-SUFFIX,zilch.com
 DOMAIN-SUFFIX,zopa.co.uk
 DOMAIN-SUFFIX,zopa.com
+IP-CIDR,31.94.76.0/24,no-resolve
