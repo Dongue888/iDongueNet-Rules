@@ -1,4 +1,6 @@
+DOMAIN,entsrv-uk.vodafone.com
 DOMAIN,safebrowsing.urlsec.qq.com
+DOMAIN,vuk-gto.prod.ondemandconnectivity.com
 DOMAIN-KEYWORD,-cn
 DOMAIN-KEYWORD,alibaba
 DOMAIN-KEYWORD,alicdn
@@ -24,6 +26,7 @@ DOMAIN-SUFFIX,127.net
 DOMAIN-SUFFIX,163.com
 DOMAIN-SUFFIX,360buyimg.com
 DOMAIN-SUFFIX,36kr.com
+DOMAIN-SUFFIX,3gppnetwork.org
 DOMAIN-SUFFIX,acfun.tv
 DOMAIN-SUFFIX,akadns.net
 DOMAIN-SUFFIX,amap.com
@@ -86,3 +89,5 @@ DOMAIN-SUFFIX,youdao.com
 DOMAIN-SUFFIX,youku.com
 DOMAIN-SUFFIX,zhihu.com
 DOMAIN-SUFFIX,zhimg.com
+IP-CIDR,88.82.0.0/19,no-resolve
+IP-CIDR,148.252.188.0/24,no-resolve
