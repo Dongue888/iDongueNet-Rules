@@ -1,5 +1,6 @@
 DOMAIN,581b4d3f0c27.0bc7816c.eu-west-1.token.awswaf.com
 DOMAIN,581b4d3f0c27.eu-west-1.sdk.awswaf.com
+DOMAIN,aa.online-metrix.net
 DOMAIN,asset-metadata-service-production.s3.amazonaws.com
 DOMAIN,d1dwhf283nul1c.cloudfront.net
 DOMAIN,fqiibg.attr.appsflyersdk.com
@@ -9,6 +10,7 @@ DOMAIN,fqiibg.dynamic-config-api.appsflyersdk.com
 DOMAIN,fqiibg.dynamic-report-api.appsflyersdk.com
 DOMAIN,fqiibg.launches.appsflyersdk.com
 DOMAIN,fqiibg.skadsdk.appsflyersdk.com
+DOMAIN,h64.online-metrix.net
 DOMAIN,kraken.zendesk.com
 DOMAIN,monzo.statuspage.io
 DOMAIN,o2129.ingest.sentry.io
@@ -42,6 +44,7 @@ DOMAIN-SUFFIX,monzo.com
 DOMAIN-SUFFIX,paypal.com
 DOMAIN-SUFFIX,paypalobjects.com
 DOMAIN-SUFFIX,payzilch.com
+DOMAIN-SUFFIX,skrill.com
 DOMAIN-SUFFIX,sumup.com
 DOMAIN-SUFFIX,sumup.io
 DOMAIN-SUFFIX,sumup.net
