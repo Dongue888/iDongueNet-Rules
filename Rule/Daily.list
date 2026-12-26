@@ -66,6 +66,9 @@ DOMAIN-SUFFIX,bazel.build
 DOMAIN-SUFFIX,bbc.com
 DOMAIN-SUFFIX,bdn.dev
 DOMAIN-SUFFIX,beatthatquote.com
+DOMAIN-SUFFIX,bitbrowser.cn
+DOMAIN-SUFFIX,bitbrowser.com
+DOMAIN-SUFFIX,bitbrowser.net
 DOMAIN-SUFFIX,blink.org
 DOMAIN-SUFFIX,blog.google
 DOMAIN-SUFFIX,blogblog.com
@@ -703,6 +706,8 @@ DOMAIN-SUFFIX,thinkwithgoogle.com
 DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,tiktok.com
 DOMAIN-SUFFIX,tiltbrush.com
+DOMAIN-SUFFIX,todetect.cn
+DOMAIN-SUFFIX,todetect.net
 DOMAIN-SUFFIX,tumblr.com
 DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,twitch.tv
