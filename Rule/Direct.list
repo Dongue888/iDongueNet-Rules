@@ -89,5 +89,8 @@ DOMAIN-SUFFIX,youdao.com
 DOMAIN-SUFFIX,youku.com
 DOMAIN-SUFFIX,zhihu.com
 DOMAIN-SUFFIX,zhimg.com
+IP-CIDR,62.52.0.0/16,no-resolve
 IP-CIDR,88.82.0.0/19,no-resolve
+IP-CIDR,139.7.117.160/28,no-resolve
 IP-CIDR,148.252.188.0/24,no-resolve
+IP-CIDR,213.20.0.0/16,no-resolve
