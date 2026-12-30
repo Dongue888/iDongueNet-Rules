@@ -1,0 +1,14 @@
+#!name=Reloc Anti-Snapback (Enhanced)
+#!desc=拦截苹果 Wi-Fi/基站辅助定位与离线定位瓦片库（gs-loc + cl2~cl5），防止 Reloc 远距离虚拟定位回弹；不拦截 ls.apple.com（Apple 地图正常）、不拦截 push.apple.com（TG/X 推送正常）、不干扰 MitM（Siri 大模型正常）。平时正常定位时可关闭此模块。
+
+[Rule]
+DOMAIN,gs-loc.apple.com,REJECT
+DOMAIN,gs-loc-cn.apple.com,REJECT
+DOMAIN,cl2.apple.com,REJECT
+DOMAIN,cl2-cn.apple.com,REJECT
+DOMAIN,cl3.apple.com,REJECT
+DOMAIN,cl3-cn.apple.com,REJECT
+DOMAIN,cl4.apple.com,REJECT
+DOMAIN,cl4-cn.apple.com,REJECT
+DOMAIN,cl5.apple.com,REJECT
+DOMAIN,cl5-cn.apple.com,REJECT
